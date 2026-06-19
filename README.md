@@ -18,7 +18,7 @@ This repository now anchors a single long-form learning arc that combines:
 
 ## 1) Combined “Python + ML Mastery Track” Prompt
 
-Copy/paste this prompt into a new chat to begin the full curriculum:
+Copy/paste this prompt into a new chat session with your AI assistant to begin the full curriculum:
 
 > I want you to act as my mentor for a combined Python + Machine Learning + Data Science mastery track.
 >
@@ -155,7 +155,7 @@ Copy/paste this prompt into a new chat to begin the full curriculum:
 This blueprint can be expanded with:
 
 - Full textbook-style weekly write-ups
-- A GitHub repo structure for the curriculum
+- A curriculum folder structure within this repository
 - Starter datasets
 - A mathematics cheat-sheet
 - A visual roadmap poster
